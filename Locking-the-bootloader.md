@@ -17,7 +17,7 @@ export AVB_RSA2048_KEY_PATH=.release-keys/avbkey_rsa2048.pem
 avbtool extract_public_key --key .release-keys/avbkey_rsa4096.pem --output pkmd.bin
 fastboot flash avb_custom_key pkmd.bin
 ```
-5. Flash your built ROM
+5. Flash your built ROM and explicity `fastboot flash vbmeta out/target/product/FP6/vbmeta.img`
 6. Make sure your ROM boots and works as expected, then reboot to bootloader
 7. Verify your generated vbmeta.img
 <details>
