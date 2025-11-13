@@ -1,3 +1,5 @@
+WORK IN PROGRESS - DO NOT TRY
+
 1. Generate the AVB keys
 ```
 cd ~/android/lineage-23
