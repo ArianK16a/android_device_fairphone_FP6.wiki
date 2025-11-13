@@ -19,14 +19,41 @@ fastboot flash avb_custom_key pkmd.bin
 ```
 5. Flash your built ROM
 6. Make sure your ROM boots and works as expected, then reboot to bootloader
-7. Make sure your device is unlockable in case something goes wrong
+7. Verify your generated vbmeta.img
+<details>
+  <summary>details</summary>
+
+* The checksum of the public key should be the one of your generated key:
+```
+$ avbtool info_image --image out/target/product/FP6/vbmeta.img
+[...]
+Public key (sha1):        aa50fd09831b515b5fcafb855476ef479630ccf9
+[...]
+$ sha1sum pkmd.bin 
+aa50fd09831b515b5fcafb855476ef479630ccf9  pkmd.bin
+```
+* The rollback index locations should match stock and the indices should be equal or higher (note that only init_boot, boot, recovery and vbmeta_system have rollback indices, for example on `FP6.QREL.15.91.0`:
+```
+$ avbtool info_image --image ~/android/vendor/sm8650/FP6/images/vbmeta_system.img 
+[...]
+Rollback Index:           1746403200
+```
+You can translate that timestamp to a readable one like this:
+```
+$ date -d @1751673600
+Sat  5 Jul 02:00:00 CEST 2025
+```
+It usually is the security patch level of the stock ROM in GMT timezone.
+</details>
+
+8. Make sure your device is unlockable in case something goes wrong
 ```
 $ fastboot flashing get_unlock_ability
 (bootloader) get_unlock_ability: 1
 OKAY [  0.001s]
 Finished. Total time: 0.001s
 ```
-8. Lock the bootloader
+9. Lock the bootloader
 ```
 fastboot flashing lock
 ```
