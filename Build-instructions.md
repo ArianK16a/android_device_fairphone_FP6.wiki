@@ -37,19 +37,19 @@
   <project name="ArianK16a/android_kernel_fairphone_sm7635-devicetrees" path="kernel/fairphone/sm7635-devicetrees" remote="github" revision="lineage-22.2"  />
   <project name="ArianK16a/android_kernel_fairphone_sm7635-modules" path="kernel/fairphone/sm7635-modules" remote="github" revision="lineage-22.2"  />
 
-  <!-- Vendor - not pushed anywhere yet-->
-  <!-- <project name="ArianK16a/proprietary_vendor_fairphone_FP6" path="vendor/fairphone/FP6" remote="mainlining" revision="lineage-22.2" /> -->
+  <!-- Vendor -->
+  <remote fetch="https://git.mainlining.org:4567" name="mainlining" revision="lineage-23.0" clone-depth="1" />
+  <project name="ArianK16a/proprietary_vendor_fairphone_FP6" path="vendor/fairphone/FP6" remote="mainlining" revision="lineage-23.0" />
 
   <project name="ArianK16a/android_packages_apps_AlertSlider" path="packages/apps/AlertSlider" remote="github" revision="lineage-22.2" />
 </manifest>
 ```
 </details>
 
-3. Extract the proprietary files from the stock OS:
+3. (optional, to ensure the integrity of vendor/fairphone/FP6) Extract the proprietary files from the stock OS:
 `cd device/fairphone/FP6 && ./extract-files.py https://fairphone-android-builds.ams3.digitaloceanspaces.com/FP6/A15/FP6.QREL.15.122.0.20250718182448_VS1E-factory.zip && cd ../../../`
 This generates the vendor/fairphone/FP6 repository and should be re-run everytime proprietary-files.txt or extract-files.py changed.
 4. Extract the proprietary files for WFD from Xiaomi 15's Android 16 ROM
 `./extract-files.py --section "*dada*" --kang --common-only https://bn.d.miui.com/OS2.0.217.0.WOCMIXM/dada_global-ota_full-OS2.0.217.0.WOCMIXM-user-16.0-0be7332545.zip`
-4. Apply the unmerged platform patches from the section above
-5. Start the build: `brunch FP6
+g. Start the build: `brunch FP6
 `
