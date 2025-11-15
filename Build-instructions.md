@@ -46,7 +46,7 @@
 ```
 </details>
 
-3. (optional, to ensure the integrity of vendor/fairphone/FP6) Extract the proprietary files from the stock OS:
+3. (optional on lineage-23.0, useful to ensure the integrity of vendor/fairphone/FP6) Extract the proprietary files from the stock OS:
 `cd device/fairphone/FP6 && ./extract-files.py https://fairphone-android-builds.ams3.digitaloceanspaces.com/FP6/A15/FP6.QREL.15.122.0.20250718182448_VS1E-factory.zip && cd ../../../`
 This generates the vendor/fairphone/FP6 repository and should be re-run everytime proprietary-files.txt or extract-files.py changed.
 4. Extract the proprietary files for WFD from Xiaomi 15's Android 16 ROM
