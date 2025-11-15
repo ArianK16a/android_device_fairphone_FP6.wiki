@@ -15,8 +15,9 @@
   <project name="ArianK16a/android_kernel_fairphone_sm7635-devicetrees" path="kernel/fairphone/sm7635-devicetrees" remote="github" revision="lineage-22.2"  />
   <project name="ArianK16a/android_kernel_fairphone_sm7635-modules" path="kernel/fairphone/sm7635-modules" remote="github" revision="lineage-23.0"  />
 
-  <!-- Vendor - not pushed anywhere yet-->
-  <!-- <project name="ArianK16a/proprietary_vendor_fairphone_FP6" path="vendor/fairphone/FP6" remote="mainlining" revision="lineage-23.0" /> -->
+  <!-- Vendor -->
+  <remote fetch="https://git.mainlining.org:4567" name="mainlining" revision="lineage-23.0" clone-depth="1" />
+  <project name="ArianK16a/proprietary_vendor_fairphone_FP6" path="vendor/fairphone/FP6" remote="mainlining" revision="lineage-23.0" />
 
   <project name="ArianK16a/android_packages_apps_AlertSlider" path="packages/apps/AlertSlider" remote="github" revision="lineage-22.2" />
 </manifest>
@@ -37,9 +38,8 @@
   <project name="ArianK16a/android_kernel_fairphone_sm7635-devicetrees" path="kernel/fairphone/sm7635-devicetrees" remote="github" revision="lineage-22.2"  />
   <project name="ArianK16a/android_kernel_fairphone_sm7635-modules" path="kernel/fairphone/sm7635-modules" remote="github" revision="lineage-22.2"  />
 
-  <!-- Vendor -->
-  <remote fetch="https://git.mainlining.org:4567" name="mainlining" revision="lineage-23.0" clone-depth="1" />
-  <project name="ArianK16a/proprietary_vendor_fairphone_FP6" path="vendor/fairphone/FP6" remote="mainlining" revision="lineage-23.0" />
+  <!-- Vendor - not pushed anywhere yet-->
+  <!-- <project name="ArianK16a/proprietary_vendor_fairphone_FP6" path="vendor/fairphone/FP6" remote="mainlining" revision="lineage-23.0" /> -->
 
   <project name="ArianK16a/android_packages_apps_AlertSlider" path="packages/apps/AlertSlider" remote="github" revision="lineage-22.2" />
 </manifest>
