@@ -51,6 +51,6 @@ After that, run `repo sync` again
 `cd device/fairphone/FP6 && ./extract-files.py https://fairphone-android-builds.ams3.digitaloceanspaces.com/FP6/A15/FP6.QREL.15.122.0.20250718182448_VS1E-factory.zip && cd ../../../`
 This generates the vendor/fairphone/FP6 repository and should be re-run everytime proprietary-files.txt or extract-files.py changed.
 4. (only for lineage-23.0 if you ran step 3) Extract the proprietary files for WFD from Xiaomi 15's Android 16 ROM
-`./extract-files.py --section "*dada*" --kang --common-only https://bn.d.miui.com/OS2.0.217.0.WOCMIXM/dada_global-ota_full-OS2.0.217.0.WOCMIXM-user-16.0-0be7332545.zip`
+`./extract-files.py --section "*dada*" --kang https://bn.d.miui.com/OS2.0.217.0.WOCMIXM/dada_global-ota_full-OS2.0.217.0.WOCMIXM-user-16.0-0be7332545.zip`
 5. Start the build: `brunch FP6
 `
