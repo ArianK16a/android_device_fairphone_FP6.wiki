@@ -1,16 +1,14 @@
-WORK IN PROGRESS - DO NOT TRY
+Verified to work on lineage-23.1
 
 1. Generate the AVB keys
 ```
 cd ~/android/lineage-23
 mkdir .release-keys
 cd .release-keys
-openssl genrsa -out avbkey_rsa2048.pem 2048
 openssl genrsa -out avbkey_rsa4096.pem 4096
 ```
 2. Tell the build system to use your generated keys (replace _arian_ by your user of course)
 ```
-export AVB_RSA4096_KEY_PATH=.release-keys/avbkey_rsa4096.pem
 export AVB_RSA2048_KEY_PATH=.release-keys/avbkey_rsa2048.pem
 ```
 3. Run your build as usual (and preferably sign it according to https://wiki.lineageos.org/signing_builds)
