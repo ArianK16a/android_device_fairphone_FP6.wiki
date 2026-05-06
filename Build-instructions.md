@@ -16,7 +16,7 @@
   <project name="ArianK16a/android_kernel_fairphone_sm7635-modules" path="kernel/fairphone/sm7635-modules" remote="github"  />
 
   <!-- Vendor -->
-  <remote fetch="https://git.mainlining.org" name="mainlining" revision="lineage-23.1" clone-depth="1" />
+  <remote fetch="https://git.mainlining.org" name="mainlining" revision="lineage-23.2" clone-depth="1" />
   <project name="ArianK16a/proprietary_vendor_fairphone_FP6" path="vendor/fairphone/FP6" remote="mainlining" />
 
   <!-- NFC -->
