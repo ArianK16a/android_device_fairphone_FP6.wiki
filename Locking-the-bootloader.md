@@ -6,7 +6,7 @@ cd .release-keys
 openssl genrsa -out avbkey_rsa4096.pem 4096
 ```
 
-2. Tell the build system to use your generated keys (replace _arian_ by your user of course)
+2. Tell the build system to use your generated keys
 ```
 export AVB_CUSTOM_KEY_PATH=.release-keys/avbkey_rsa4096.pem
 export AVB_CUSTOM_ALGORITHM=SHA256_RSA4096
